@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Nihal Roshan CK, software engineer">
+<style>
+  .e{stroke:#d5d9de;stroke-width:1}
+  .p{stroke:#c2410c;stroke-width:2;stroke-linecap:round;fill:none;stroke-dasharray:14 400;animation:run 4s linear infinite}
+  .n{fill:#5b616b}
+  .h{fill:#c2410c;animation:blink 3s ease-in-out infinite}
+  .k{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b616b;letter-spacing:.5px}
+  .t{font:800 78px "Helvetica Neue",Helvetica,Arial,sans-serif;fill:#121417;letter-spacing:-3px}
+  .s{font:400 24px "Helvetica Neue",Helvetica,Arial,sans-serif;fill:#121417}
+  .a{fill:#c2410c}
+  .cur{fill:#c2410c;animation:blink 1.1s steps(1) infinite}
+  @keyframes run{from{stroke-dashoffset:406}to{stroke-dashoffset:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+  @media (prefers-reduced-motion:reduce){.p,.h,.cur{animation:none}}
+</style>
+<rect width="1200" height="360" fill="#f5f6f7"/>
+<line class="e" x1="954" y1="75" x2="872" y2="57"/>
+<line class="e" x1="954" y1="75" x2="891" y2="104"/>
+<line class="e" x1="954" y1="75" x2="1019" y2="74"/>
+<line class="e" x1="1058" y1="52" x2="1162" y2="44"/>
+<line class="e" x1="1058" y1="52" x2="1125" y2="117"/>
+<line class="e" x1="1058" y1="52" x2="1019" y2="74"/>
+<line class="e" x1="1021" y1="140" x2="1068" y2="158"/>
+<line class="e" x1="1021" y1="140" x2="1019" y2="74"/>
+<line class="e" x1="869" y1="182" x2="908" y2="204"/>
+<line class="e" x1="869" y1="182" x2="863" y2="230"/>
+<line class="e" x1="872" y1="57" x2="891" y2="104"/>
+<line class="e" x1="986" y1="278" x2="1051" y2="314"/>
+<line class="e" x1="986" y1="278" x2="1002" y2="229"/>
+<line class="e" x1="1051" y1="314" x2="1119" y2="313"/>
+<line class="e" x1="1162" y1="44" x2="1125" y2="117"/>
+<line class="e" x1="1125" y1="117" x2="1068" y2="158"/>
+<line class="e" x1="1125" y1="117" x2="1156" y2="164"/>
+<line class="e" x1="908" y1="204" x2="863" y2="230"/>
+<line class="e" x1="908" y1="204" x2="939" y2="155"/>
+<line class="e" x1="1068" y1="158" x2="1072" y2="208"/>
+<line class="e" x1="1104" y1="240" x2="1072" y2="208"/>
+<line class="e" x1="1104" y1="240" x2="1119" y2="313"/>
+<line class="e" x1="1104" y1="240" x2="1155" y2="237"/>
+<line class="e" x1="863" y1="230" x2="858" y2="292"/>
+<line class="e" x1="863" y1="230" x2="903" y2="262"/>
+<line class="e" x1="1002" y1="229" x2="968" y2="200"/>
+<line class="e" x1="939" y1="155" x2="968" y2="200"/>
+<line class="e" x1="1155" y1="237" x2="1156" y2="164"/>
+<line class="e" x1="858" y1="292" x2="903" y2="262"/>
+<path class="p" d="M954 75L872 57" style="animation-delay:-0.00s;animation-duration:2.6s"/>
+<path class="p" d="M1058 52L1162 44" style="animation-delay:-0.37s;animation-duration:3.2s"/>
+<path class="p" d="M1021 140L1068 158" style="animation-delay:-0.74s;animation-duration:3.8s"/>
+<path class="p" d="M869 182L863 230" style="animation-delay:-1.11s;animation-duration:4.4s"/>
+<path class="p" d="M986 278L1002 229" style="animation-delay:-1.48s;animation-duration:2.6s"/>
+<path class="p" d="M1125 117L1068 158" style="animation-delay:-1.85s;animation-duration:3.2s"/>
+<path class="p" d="M908 204L939 155" style="animation-delay:-2.22s;animation-duration:3.8s"/>
+<path class="p" d="M1104 240L1119 313" style="animation-delay:-2.59s;animation-duration:4.4s"/>
+<path class="p" d="M863 230L903 262" style="animation-delay:-2.96s;animation-duration:2.6s"/>
+<path class="p" d="M1155 237L1156 164" style="animation-delay:-3.33s;animation-duration:3.2s"/>
+<rect class="h" x="950" y="71" width="8" height="8" style="animation-delay:-0.0s"/>
+<circle class="n" cx="1058" cy="52" r="2.2"/>
+<circle class="n" cx="1021" cy="140" r="2.2"/>
+<circle class="n" cx="869" cy="182" r="2.2"/>
+<circle class="n" cx="872" cy="57" r="2.2"/>
+<circle class="n" cx="986" cy="278" r="2.2"/>
+<circle class="n" cx="1051" cy="314" r="2.2"/>
+<rect class="h" x="1158" y="40" width="8" height="8" style="animation-delay:-2.8s"/>
+<circle class="n" cx="1125" cy="117" r="2.2"/>
+<circle class="n" cx="908" cy="204" r="2.2"/>
+<circle class="n" cx="1068" cy="158" r="2.2"/>
+<circle class="n" cx="1104" cy="240" r="2.2"/>
+<circle class="n" cx="863" cy="230" r="2.2"/>
+<circle class="n" cx="1072" cy="208" r="2.2"/>
+<rect class="h" x="1115" y="309" width="8" height="8" style="animation-delay:-5.6s"/>
+<circle class="n" cx="1002" cy="229" r="2.2"/>
+<circle class="n" cx="891" cy="104" r="2.2"/>
+<circle class="n" cx="939" cy="155" r="2.2"/>
+<circle class="n" cx="968" cy="200" r="2.2"/>
+<circle class="n" cx="1155" cy="237" r="2.2"/>
+<circle class="n" cx="858" cy="292" r="2.2"/>
+<rect class="h" x="1015" y="70" width="8" height="8" style="animation-delay:-8.4s"/>
+<circle class="n" cx="903" cy="262" r="2.2"/>
+<circle class="n" cx="1156" cy="164" r="2.2"/>
+<text class="k" x="64" y="92">INDIA · REMOTE · ~3 YRS IN PRODUCTION</text>
+<text class="t" x="60" y="182">NIHAL ROSHAN CK<tspan class="a">.</tspan></text>
+<text class="s" x="64" y="236">Software engineer. I build the <tspan class="a">systems underneath</tspan>:</text>
+<text class="s" x="64" y="270">backends, workflow engines, AI agents, and the apps on top.</text>
+<text class="k" x="64" y="318">$ status --vehicle WDD2050421F7XXXX  →  <tspan class="a">Reserved</tspan></text>
+<rect class="cur" x="527" y="305" width="9" height="17"/>
+</svg>

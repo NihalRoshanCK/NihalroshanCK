@@ -1,46 +1,64 @@
-<h1 align="center">Hi 👋, I'm Nihal Roshan</h1>
-<h3 align="center">A Passionate Engineer</h3>
-<img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/q6QO4I8btXkjvkPXIX/giphy.gif?cid=ecf05e479ko2seqezse2sdshjpeqlhjjn01e0xvsaic811o3&ep=v1_gifs_search&rid=giphy.gif&ct=g">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Nihal Roshan CK. Software engineer. I build the systems underneath: backends, workflow engines, AI agents, and the apps on top." src="assets/banner-dark.svg" width="100%">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nihalroshan55&label=Profile%20views&color=0e75b6&style=flat" alt="nihalroshan55" /> </p>
+I work where correctness is the whole job: stock that has to reconcile, reservations that can't double up, audit trails that have to hold. Python and JavaScript, about 3 years in production, one small team led.
 
+### Status is an output, not a field
 
-<p align="left"> <a href="https://twitter.com/nihal_roshan__" target="blank"><img src="https://img.shields.io/twitter/follow/nihal_roshan__?logo=twitter&style=for-the-badge" alt="nihal_roshan__" /></a> </p>
+On the automotive ERP I work on, nobody types a car's status. Every VIN moves only when a real document says so, and every move is logged:
 
-- 🔭 I’m currently working on **Frappe ERPNEXT Appilcations **
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> InStock: purchase receipt
+    InStock --> Reserved: advance paid
+    Reserved --> InStock: order cancelled
+    Reserved --> Sold: invoice
+    Sold --> Delivered: delivery note
+    Delivered --> InStock: sales return
+    InStock --> TestDrive: test drive started
+    TestDrive --> InStock: test drive done
+    InStock --> Rented: rental agreement
+    Rented --> InStock: agreement closed
+    InStock --> InWorkshop: repair order
+    InWorkshop --> InStock: repair done
+```
 
-- 🌱 I’m currently learning **more about "Low Code No Code Applications"**
+Ask a car "why are you In Workshop?" and it answers with a repair order you can click.
 
-- 👯 I’m looking to collaborate on **Frappe Modules and Applications**
+### Where I am
 
-- 💬 Ask me about **Frappe.ErpNext.React.Django.Python**
+```text
+2025 → now   Technical Consultant · Quark Cyber Systems
+             primary Frappe developer on an automotive dealer ERP (ERPNext v15)
+             per-VIN tracking · reservations · workshop · scheduling · sub-dealers
+             built QCS Flow (durable workflows + AI agents) and QCS Marketing
 
-- 📫 How to reach me **nihalroshan55@gmail.com**
+2024 → 2025  Technical Lead · Anther Technology
+             led 2–3 engineers · antPOS from client requirements to production
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+2024         Software Engineer · Anther Technology
+             POS counters: batches, serial numbers, returns · UPI payment QR codes
+```
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/@nihalroshan55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="@nihalroshan55" height="30" width="40" /></a>
-<a href="https://dev.to/nihalroshan55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="nihalroshan55" height="30" width="40" /></a>
-<a href="https://twitter.com/nihal_roshan__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nihal_roshan__" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nihal-roshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nihal-roshan" height="30" width="40" /></a>
-<a href="https://codesandbox.com/nihalroshan55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="nihalroshan55" height="30" width="40" /></a>
-<a href="https://dribbble.com/nihal roshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="nihal roshan" height="30" width="40" /></a>
-<a href="https://www.behance.net/nihal roshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="nihal roshan" height="30" width="40" /></a>
-<a href="https://medium.com/@nihal roshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@nihal roshan" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/nihalroshan" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="nihalroshan" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@nihalroshan55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@nihalroshan55" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nihalroshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nihalroshan" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@nihalroshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@nihalroshan" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/nihalrov8g1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="nihalrov8g1" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/nihalroshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="nihalroshan" height="30" width="40" /></a>
-</p>
+### Things I've built
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+| | |
+|---|---|
+| **[Test Studio](https://github.com/NihalRoshanCK/Test-Studio)** | Browser tests that read like sentences. Frappe-aware steps on Playwright, 3 browsers, and an MCP server so AI agents can write and run tests. MIT. |
+| **[antPOS](https://github.com/anthertech/antPOS)** | Point of sale for ERPNext with live stock, a full audit trail and reports. Led it end to end. |
+| **Karate Championship** | Tournament platform: entries, fair knockout brackets that keep club mates apart, live scoring. *(private)* |
+| **[Runway](https://github.com/NihalRoshanCK/Runway-server)** | Courier and logistics platform. [client](https://github.com/NihalRoshanCK/Ranway-client) · [live](https://ranway-client.vercel.app) |
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/Nihal Roshan"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Nihal Roshan" /></a></p><br><br>
+Small tools, because I'd rather build it than click it 40 times: [YouTube downloader](https://github.com/NihalRoshanCK/youtube-downloder) · [snipping tool](https://github.com/NihalRoshanCK/snipping-tool) · [barcode generator](https://github.com/NihalRoshanCK/barcode_generater)
+
+### Toolbox
+
+`Python` `JavaScript` `SQL` · `Frappe / ERPNext` `Django REST Framework` `REST` `GraphQL` · `Vue.js` `React` `Tailwind CSS` · `PostgreSQL` `MariaDB` `Redis` · `Docker` `NGINX` `AWS EC2` `Linux` `Playwright`
+
+### Say hi
+
+[nihalroshan55@gmail.com](mailto:nihalroshan55@gmail.com) · [LinkedIn](https://linkedin.com/in/nihal-roshan-aa9631244) · [LeetCode](https://leetcode.com/u/NihalRoshan)
