@@ -81,6 +81,6 @@
 <text class="t" x="60" y="182">NIHAL ROSHAN CK<tspan class="a">.</tspan></text>
 <text class="s" x="64" y="236">Software engineer. I build the <tspan class="a">systems underneath</tspan>:</text>
 <text class="s" x="64" y="270">backends, workflow engines, AI agents, and the apps on top.</text>
-<text class="k" x="64" y="318">$ status --vehicle WDD2050421F7XXXX  →  <tspan class="a">Reserved</tspan></text>
-<rect class="cur" x="527" y="305" width="9" height="17"/>
+<text class="k" x="64" y="318">$ status --order SO-2041  →  <tspan class="a">Paid</tspan></text>
+<rect class="cur" x="364" y="305" width="9" height="17"/>
 </svg>
