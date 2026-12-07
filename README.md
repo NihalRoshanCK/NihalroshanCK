@@ -8,7 +8,7 @@ I work where correctness is the whole job: stock that has to reconcile, reservat
 
 ### Status is an output, not a field
 
-On the automotive ERP I work on, nobody types a car's status. Every VIN moves only when a real document says so, and every move is logged:
+On a car dealer ERP I've worked on, nobody types a car's status. Every VIN moves only when a real document says so, and every move is logged:
 
 ```mermaid
 stateDiagram-v2
@@ -29,31 +29,14 @@ stateDiagram-v2
 
 Ask a car "why are you In Workshop?" and it answers with a repair order you can click.
 
-### Where I am
+### Now
 
-```text
-2025 → now   Technical Consultant · Quark Cyber Systems
-             primary Frappe developer on an automotive dealer ERP (ERPNext v15)
-             per-VIN tracking · reservations · workshop · scheduling · sub-dealers
-             built QCS Flow (durable workflows + AI agents) and QCS Marketing
+Technical Consultant at **Quark Cyber Systems**, building dealer ERP and workflow automation on Frappe. Previously Technical Lead at **Anther Technology**, where I led a team of 2–3 engineers and the [antPOS](https://github.com/anthertech/antPOS) point-of-sale product. Full story on [LinkedIn](https://linkedin.com/in/nihal-roshan-aa9631244).
 
-2024 → 2025  Technical Lead · Anther Technology
-             led 2–3 engineers · antPOS from client requirements to production
+### Not in my pinned repos
 
-2024         Software Engineer · Anther Technology
-             POS counters: batches, serial numbers, returns · UPI payment QR codes
-```
-
-### Things I've built
-
-| | |
-|---|---|
-| **[Test Studio](https://github.com/NihalRoshanCK/Test-Studio)** | Browser tests that read like sentences. Frappe-aware steps on Playwright, 3 browsers, and an MCP server so AI agents can write and run tests. MIT. |
-| **[antPOS](https://github.com/anthertech/antPOS)** | Point of sale for ERPNext with live stock, a full audit trail and reports. Led it end to end. |
-| **Karate Championship** | Tournament platform: entries, fair knockout brackets that keep club mates apart, live scoring. *(private)* |
-| **[Runway](https://github.com/NihalRoshanCK/Runway-server)** | Courier and logistics platform. [client](https://github.com/NihalRoshanCK/Ranway-client) · [live](https://ranway-client.vercel.app) |
-
-Small tools, because I'd rather build it than click it 40 times: [YouTube downloader](https://github.com/NihalRoshanCK/youtube-downloder) · [snipping tool](https://github.com/NihalRoshanCK/snipping-tool) · [barcode generator](https://github.com/NihalRoshanCK/barcode_generater)
+- **[antPOS](https://github.com/anthertech/antPOS)**: point of sale for ERPNext with live stock, a full audit trail and reports. Lives in the company org; I led it end to end.
+- **Karate Championship**: tournament platform with entries, fair knockout brackets that keep club mates apart, and live scoring. Private repo, happy to demo.
 
 ### Toolbox
 
